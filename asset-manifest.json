@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/curso-react-router-proyecto2/static/css/main.c79ea7d3.css",
+    "main.js": "/curso-react-router-proyecto2/static/js/main.d6ee4e27.js",
+    "static/media/page.jpg": "/curso-react-router-proyecto2/static/media/page.b3b3a4e8aa014b5004b0.jpg",
+    "index.html": "/curso-react-router-proyecto2/index.html",
+    "static/media/delete.svg": "/curso-react-router-proyecto2/static/media/delete.331149da222541bc87c25bf8d775a070.svg",
+    "static/media/edit.svg": "/curso-react-router-proyecto2/static/media/edit.13a9fa54a2aa63e680b52c6035174960.svg",
+    "static/media/check.svg": "/curso-react-router-proyecto2/static/media/check.fa4fb594b16385306a04b9c87c0feb55.svg",
+    "main.c79ea7d3.css.map": "/curso-react-router-proyecto2/static/css/main.c79ea7d3.css.map",
+    "main.d6ee4e27.js.map": "/curso-react-router-proyecto2/static/js/main.d6ee4e27.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c79ea7d3.css",
+    "static/js/main.d6ee4e27.js"
+  ]
+}
